@@ -12,31 +12,30 @@
 ## Пример
 
 ### исходные данные
-6
-kare 10
-kado 10
-kanojo 20
-karetachi 1
-korosu 7
-sakura 3
-3
-k
-ka
-kar
+6  
+kare 10  
+kado 10  
+kanojo 20  
+karetachi 1  
+korosu 7  
+sakura 3  
+3  
+k  
+ka  
+kar  
 
 ### результат
-kanojo
-kare
-korosu
-karetachi
+kanojo  
+kare  
+korosu  
+karetachi  
 
-kanojo
-kare
-karetachi
+kanojo  
+kare  
+karetachi  
 
-kare
-karetachi
-
+kare  
+karetachi  
 
 
 ## Решение должно отвечать следующим требованиям:
